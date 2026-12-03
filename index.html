@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shreenidhi E | Computer Science &amp; Engineering Student</title>
+  <meta name="description" content="Personal portfolio of Shreenidhi E, a Computer Science and Engineering student building projects across software development, web development, data analysis, machine learning, and NLP.">
+  <meta name="author" content="Shreenidhi E">
+  <meta name="theme-color" content="#0b1220">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shreenidhi E | Computer Science &amp; Engineering Student">
+  <meta property="og:description" content="Personal portfolio of Shreenidhi E, a Computer Science and Engineering student building projects across software development, web development, data analysis, machine learning, and NLP.">
+  <meta property="og:locale" content="en_IN">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navbar -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Shreenidhi E Home">
+        <span class="brand-mark" aria-hidden="true">SE</span>
+        <span class="brand-name">Shreenidhi E</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch to light mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link active">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Nambiyur, India
+          </p>
+          <h1 class="hero-title">Hi, I'm Shreenidhi.</h1>
+          <p class="hero-role">Computer Science &amp; Engineering Student</p>
+          <p class="hero-positioning">Software Development &bull; Web Development &bull; Data &amp; Machine Learning</p>
+
+          <p class="hero-description">
+            I enjoy turning ideas into practical digital experiences and building software that solves real problems.
+          </p>
+          <p class="hero-subnote">
+            Currently exploring web development, Python, data-driven applications, machine learning, and NLP through hands-on projects.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Work</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Developer Links">
+            <a
+              href="https://github.com/shree771"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="GitHub profile"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a
+              href="https://linkedin.com/in/shreenidhi-e-815b78327"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-pill"
+              aria-label="LinkedIn profile"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">About</p>
+          <h2 class="section-title">Curiosity, problem solving, and hands-on building.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              I'm a Computer Science and Engineering student who enjoys building practical software and exploring different areas of technology. My projects have taken me across web development, data analysis, machine learning, and NLP&mdash;from creating Flask applications that process live news feeds to organizing workflows with PHP and MySQL.
+            </p>
+            <p>
+              I enjoy solving problems, learning new technologies, and turning ideas into working applications. Rather than limiting myself to one area, I like experimenting with different tools and understanding how backend logic, clean interfaces, and data insights can be combined to create useful solutions.
+            </p>
+            <p class="about-mantra">
+              Build <span>&bull;</span> Learn <span>&bull;</span> Experiment <span>&bull;</span> Improve
+            </p>
+          </div>
+
+          <div class="about-visual card reveal" aria-hidden="true">
+            <img
+              src="assets/images/abstract-workflow.svg"
+              alt=""
+              class="workflow-graphic"
+              width="420"
+              height="300"
+              loading="lazy"
+            >
+            <div class="about-visual-tags">
+              <span>Problem Solving</span>
+              <span>Clean Interfaces</span>
+              <span>Practical Software</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Skills</p>
+          <h2 class="section-title">Technologies &amp; Foundations</h2>
+          <p class="section-subtitle">
+            Languages, frameworks, databases, and computer science fundamentals I work with across my projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">Java</li>
+              <li class="tag">C</li>
+              <li class="tag">PHP</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18"></path></svg>
+              </span>
+              <h3>Web Development</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">Flask</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M7 14l4-4 4 3 5-6"></path></svg>
+              </span>
+              <h3>Data &amp; Machine Learning</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Pandas</li>
+              <li class="tag">Matplotlib</li>
+              <li class="tag">Machine Learning</li>
+              <li class="tag">NLP</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </span>
+              <h3>Databases</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">MySQL</li>
+              <li class="tag">MongoDB</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Git</li>
+              <li class="tag">GitHub</li>
+              <li class="tag">VS Code</li>
+              <li class="tag">Power BI</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
+              </span>
+              <h3>Core</h3>
+            </div>
+            <ul class="tag-list">
+              <li class="tag">Data Structures</li>
+              <li class="tag">Algorithms</li>
+              <li class="tag">Object-Oriented Programming</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="soft-skills-bar card reveal" aria-label="Professional Strengths">
+          <span class="soft-skills-label">How I Work</span>
+          <ul class="soft-skills-list">
+            <li>Problem Solving</li>
+            <li>Teamwork</li>
+            <li>Communication</li>
+            <li>Time Management</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Projects</p>
+          <h2 class="section-title">Things I've Built</h2>
+          <p class="section-subtitle">
+            Hands-on applications spanning web development, REST APIs, NLP, machine learning, and data visualization.
+          </p>
+        </div>
+
+        <div class="projects-showcase">
+          <!-- Featured Project 01 -->
+          <article class="project-card project-featured card reveal">
+            <div class="project-visual project-visual-news" aria-hidden="true">
+              <svg viewBox="0 0 360 220" width="360" height="220" class="project-svg">
+                <rect x="20" y="22" width="190" height="176" rx="12" class="svg-panel"/>
+                <rect x="36" y="42" width="76" height="10" rx="5" class="svg-accent"/>
+                <rect x="36" y="64" width="154" height="8" rx="4" class="svg-line"/>
+                <rect x="36" y="80" width="142" height="8" rx="4" class="svg-line-muted"/>
+                <rect x="36" y="96" width="150" height="8" rx="4" class="svg-line-muted"/>
+                <rect x="36" y="112" width="120" height="8" rx="4" class="svg-line-muted"/>
+                <rect x="36" y="138" width="152" height="40" rx="8" class="svg-subpanel"/>
+                <rect x="48" y="150" width="90" height="6" rx="3" class="svg-line"/>
+                <rect x="48" y="162" width="124" height="6" rx="3" class="svg-line-muted"/>
+                <path d="M215 110 L248 110" class="svg-flow-path"/>
+                <polygon points="244,104 256,110 244,116" class="svg-accent"/>
+                <rect x="256" y="54" width="88" height="112" rx="12" class="svg-panel-highlight"/>
+                <rect x="270" y="74" width="44" height="8" rx="4" class="svg-accent"/>
+                <rect x="270" y="94" width="60" height="7" rx="3.5" class="svg-line"/>
+                <rect x="270" y="110" width="52" height="7" rx="3.5" class="svg-line"/>
+                <rect x="270" y="126" width="56" height="7" rx="3.5" class="svg-line-muted"/>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 01</span>
+                <span class="project-tag-label">Featured Build</span>
+              </div>
+              <h3 class="project-title">Real-Time News Summarization Agent</h3>
+              <p class="project-desc">
+                A Flask-powered application that brings live news into one place and transforms lengthy articles into concise summaries using NLP.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Flask</li>
+                <li>NLP</li>
+                <li>GNews API</li>
+                <li>REST API</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/shree771/Real--Time-News-Summary-Agent"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-github"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02 -->
+          <article class="project-card card reveal">
+            <div class="project-visual project-visual-helpdesk" aria-hidden="true">
+              <svg viewBox="0 0 360 180" width="360" height="180" class="project-svg">
+                <rect x="20" y="18" width="320" height="144" rx="12" class="svg-panel"/>
+                <rect x="20" y="18" width="84" height="144" rx="12" class="svg-subpanel"/>
+                <rect x="34" y="38" width="54" height="8" rx="4" class="svg-accent"/>
+                <rect x="34" y="60" width="48" height="6" rx="3" class="svg-line-muted"/>
+                <rect x="34" y="76" width="54" height="6" rx="3" class="svg-line-muted"/>
+                <rect x="34" y="92" width="42" height="6" rx="3" class="svg-line-muted"/>
+                <rect x="120" y="34" width="202" height="32" rx="8" class="svg-panel-highlight"/>
+                <circle cx="138" cy="50" r="5" class="svg-accent"/>
+                <rect x="152" y="46" width="96" height="8" rx="4" class="svg-line"/>
+                <rect x="274" y="44" width="36" height="12" rx="6" class="svg-pill"/>
+                <rect x="120" y="76" width="202" height="32" rx="8" class="svg-subpanel"/>
+                <circle cx="138" cy="92" r="5" class="svg-accent-alt"/>
+                <rect x="152" y="88" width="110" height="8" rx="4" class="svg-line-muted"/>
+                <rect x="120" y="118" width="202" height="32" rx="8" class="svg-subpanel"/>
+                <circle cx="138" cy="134" r="5" class="svg-accent"/>
+                <rect x="152" y="130" width="84" height="8" rx="4" class="svg-line-muted"/>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 02</span>
+              </div>
+              <h3 class="project-title">IT Helpdesk Asset Management</h3>
+              <p class="project-desc">
+                A web-based IT support system designed to organize support tickets, technician assignments, ticket progress, and employee assets in one place.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/shree771/IT-Helpdesk-Asset-Management"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-github"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03 -->
+          <article class="project-card card reveal">
+            <div class="project-visual project-visual-stock" aria-hidden="true">
+              <svg viewBox="0 0 360 180" width="360" height="180" class="project-svg">
+                <rect x="20" y="18" width="320" height="144" rx="12" class="svg-panel"/>
+                <g class="svg-grid-lines">
+                  <line x1="44" y1="48" x2="316" y2="48"/>
+                  <line x1="44" y1="84" x2="316" y2="84"/>
+                  <line x1="44" y1="120" x2="316" y2="120"/>
+                </g>
+                <path d="M44 128 L92 110 L138 118 L184 82 L232 90 L264 62" class="svg-chart-line"/>
+                <path d="M264 62 L316 44" class="svg-chart-forecast"/>
+                <circle cx="184" cy="82" r="4" class="svg-accent"/>
+                <circle cx="264" cy="62" r="5" class="svg-accent-alt"/>
+                <circle cx="316" cy="44" r="4" class="svg-accent"/>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 03</span>
+              </div>
+              <h3 class="project-title">Stock Price Prediction</h3>
+              <p class="project-desc">
+                A Python-based machine learning project that works with historical market data to explore patterns and generate future stock price predictions.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Machine Learning</li>
+                <li>Data Analysis</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/shree771/Stock-Price-Prediction"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-github"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04 -->
+          <article class="project-card card reveal">
+            <div class="project-visual project-visual-movie" aria-hidden="true">
+              <svg viewBox="0 0 360 180" width="360" height="180" class="project-svg">
+                <rect x="20" y="18" width="320" height="144" rx="12" class="svg-panel"/>
+                <rect x="48" y="96" width="26" height="44" rx="5" class="svg-bar-muted"/>
+                <rect x="90" y="76" width="26" height="64" rx="5" class="svg-bar-muted"/>
+                <rect x="132" y="54" width="26" height="86" rx="5" class="svg-bar-accent"/>
+                <rect x="174" y="42" width="26" height="98" rx="5" class="svg-bar-highlight"/>
+                <rect x="216" y="64" width="26" height="76" rx="5" class="svg-bar-accent"/>
+                <rect x="258" y="84" width="26" height="56" rx="5" class="svg-bar-muted"/>
+                <rect x="296" y="38" width="24" height="24" rx="6" class="svg-subpanel"/>
+                <polygon points="308,43 310,48 315,48 311,51 312,56 308,53 304,56 305,51 301,48 306,48" class="svg-accent"/>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 04</span>
+              </div>
+              <h3 class="project-title">Movie Rating Analyzer</h3>
+              <p class="project-desc">
+                A data analysis project that explores movie ratings, identifies highly rated titles, and turns rating patterns into clear visual insights.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>Pandas</li>
+                <li>Matplotlib</li>
+                <li>Data Analysis</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/shree771/movie-rating"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-github"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05 -->
+          <article class="project-card card reveal">
+            <div class="project-visual project-visual-portfolio" aria-hidden="true">
+              <svg viewBox="0 0 360 180" width="360" height="180" class="project-svg">
+                <rect x="28" y="24" width="218" height="132" rx="10" class="svg-panel"/>
+                <rect x="44" y="40" width="64" height="7" rx="3.5" class="svg-accent"/>
+                <rect x="44" y="60" width="128" height="10" rx="5" class="svg-line"/>
+                <rect x="44" y="78" width="102" height="7" rx="3.5" class="svg-line-muted"/>
+                <rect x="44" y="102" width="56" height="36" rx="6" class="svg-subpanel"/>
+                <rect x="110" y="102" width="56" height="36" rx="6" class="svg-subpanel"/>
+                <rect x="176" y="102" width="54" height="36" rx="6" class="svg-subpanel"/>
+                <rect x="262" y="38" width="70" height="118" rx="12" class="svg-panel-highlight"/>
+                <rect x="275" y="56" width="38" height="6" rx="3" class="svg-accent"/>
+                <rect x="275" y="72" width="44" height="22" rx="5" class="svg-subpanel"/>
+                <rect x="275" y="102" width="44" height="22" rx="5" class="svg-subpanel"/>
+                <rect x="275" y="132" width="32" height="6" rx="3" class="svg-line-muted"/>
+              </svg>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="project-number">Project 05</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                A responsive personal website designed to present my work, skills, and projects through a clean and accessible interface.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+              </ul>
+              <div class="project-actions">
+                <a
+                  href="https://github.com/shree771/Personal-Portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-github"
+                >
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Experience</p>
+          <h2 class="section-title">Practical Experience</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card card">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="timeline-title">Front-End Web Development Intern</h3>
+                  <p class="timeline-org">Kaizen Informatic</p>
+                </div>
+                <span class="timeline-period">December 2025 &ndash; January 2026</span>
+              </div>
+              <p class="timeline-desc">
+                During my internship at Kaizen Informatic, I worked on project-based frontend tasks focused on webpage layouts, styling, and user-friendly interfaces using HTML and CSS.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <!-- Pre-form Visual CTA -->
+        <div class="contact-banner card reveal">
+          <div class="contact-banner-copy">
+            <p class="section-eyebrow">Contact</p>
+            <h2 class="banner-title">Have an idea worth building?</h2>
+            <p class="banner-subtitle">Let's turn it into something useful.</p>
+          </div>
+          <a href="#contact-form" class="btn btn-primary" id="banner-cta-btn">Get In Touch</a>
+        </div>
+
+        <div class="contact-intro reveal">
+          <h3 class="contact-heading">Let's build something useful.</h3>
+          <p class="section-subtitle">
+            Have a project idea, internship opportunity, or simply want to connect? I'd be happy to hear from you.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h4 class="contact-card-title">Direct Channels</h4>
+            <ul class="contact-list">
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-label">Email</span>
+                  <div class="contact-value-row">
+                    <a href="mailto:eshreenidhi19@gmail.com" class="contact-link">eshreenidhi19@gmail.com</a>
+                    <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">Copy</button>
+                  </div>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:9025046265" class="contact-link">9025046265</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-text">Nambiyur, India</span>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path></svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-label">GitHub</span>
+                  <a href="https://github.com/shree771" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/shree771</a>
+                </div>
+              </li>
+
+              <li class="contact-item">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-label">LinkedIn</span>
+                  <a href="https://linkedin.com/in/shreenidhi-e-815b78327" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/shreenidhi-e-815b78327</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <h4 class="contact-card-title">Send a Message</h4>
+            <p class="form-note">
+              Client-side validated form. Submitting checks your details and prepares an email draft via your mail app.
+            </p>
+
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                autocomplete="name"
+                placeholder="Your full name"
+                required
+                aria-describedby="name-error"
+              >
+              <p class="field-error" id="name-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+                aria-describedby="email-error"
+              >
+              <p class="field-error" id="email-error" role="alert"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="4"
+                placeholder="Share a bit about your project or opportunity..."
+                required
+                aria-describedby="message-error"
+              ></textarea>
+              <p class="field-error" id="message-error" role="alert"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Shreenidhi E</p>
+      <ul class="footer-links" aria-label="Footer Links">
+        <li>
+          <a href="https://github.com/shree771" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </li>
+        <li>
+          <a href="https://linkedin.com/in/shreenidhi-e-815b78327" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </li>
+        <li>
+          <a href="mailto:eshreenidhi19@gmail.com">Email</a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
